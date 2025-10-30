@@ -12,64 +12,141 @@
     
     <center><h3>Logbook ini diperuntukkan sebagai pengisian pemeliharaan peralatan CNSD harian di AirNav Cabang Pontianak</h3></center>
        
-    <p>Silahkan isi list berikut :</p>
-    <ul>
-        <Li> Nama Peralatan : <input type="text"
-            placeholder="Tulis Nama Peralatan..."
-        </Li>
-        <Li> Tanggal Pemeliharaan : <input type="date"></Li>
-        <Li> Jam Pemeliharaan : <input type="time"</Li>
-        <Li> Hasil Pengecekan: </Li>
-            <ol>
-                <li>Kebersihan Ruangan  
-                    <select>
+    <p>Silahkan isi laporan berikut :</p>
+    <table>
+        <tr>
+            <td>Lokasi Cabang/Capem/Unit</td>
+            <td> : </td>
+            <td><select>
+                        <option value="Pontianak">Pontianak</option>
+                        <option value="Ketapang">Ketapang</option>
+                        <option value="Sintang">Sintang</option>
+                        <option value="Putussibau">Putussibau</option>
+                    </select></td>
+        </tr>
+    
+        <tr>
+            <td>Jenis Peralatan</td>
+            <td> : </td>
+            <td><select>
+                        <option value="KOMUNIKASI">KOMUNIKASI</option>
+                        <option value="NAVIGASI">NAVIGASI</option>
+                        <option value="DATA PROCESSING">DATA PROCESSING</option>
+                        <option value="SURVEILLANCE">SURVEILLANCE</option>
+                        <option value="FASILITAS PENUNJANG">FASILITAS PENUNJANG</option>
+                    </select></td>
+        </tr>
+    
+        <tr>
+            <td>Nama Peralatan</td>
+            <td> : </td>
+            <td><input type="text"
+            placeholder="Tulis Nama Peralatan..."</td>
+        </tr>
+       
+        <tr>
+            <td>Tanggal Pemeliharaan</td>
+            <td> : </td>
+            <td><input type="date"></td>
+        </tr>
+        <tr>
+            <td>Jam Pemeliharaan</td>
+            <td> : </td>
+            <td><input type="time"></td>
+        </tr>
+        
+        <tr>
+            <td>Hasil Pengecekan</td>
+            <td> : </td>
+        </tr>
+    </table>        
+        <ul>
+            <tr>
+                <td>
+                    <Li>Kebersihan Ruangan</Li></td>
+                <td><select>
                         <option value="Baik">Baik</option>
                         <option value="Tidak Baik">Tidak Baik</option>
                     </select>
-                    <br/>
-                </li>
-                <li>Suhu Ruangan 
-                    <select>
+                </td>
+            </tr>
+            <br/>
+            <tr>
+                <td>
+                    <Li>Suhu Ruangan</Li></td>
+                <td><select>
                         <option value="Baik">Baik</option>
                         <option value="Tidak Baik">Tidak Baik</option>
                     </select>
-                    <br/>
-                </li>
-                <li>Kondisi Peralatan
-                    <select>
+                </td>
+            </tr>
+            <br/>
+            <tr>
+                <td>
+                    <li>Kondisi Peralatan</li>></td>
+                <td><select>
                         <option value="Normal">Normal</option>
                         <option value="Tidak Normal">Tidak Normal</option>
                     </select>
-                    <br/>
-                </li>
-                <li>TX Main 
+                </td>
+            </tr>
+            <br/>
+            <tr>
+                <td>
+                    <li>TX Main</li></td>
+                <td> 
                     <input type="radio" value="TX 1" name="TX Main">TX 1
                     <input type="radio" value="TX 2" name="TX Main">TX 2
-                </li>
-                <li>RX Main
+                </td>
+            </tr>
+            <br/>
+            <tr>
+                <td><li>RX Main</li></td>
+                <td>
                     <input type="radio" value="RX 1" name="RX Main">RX 1
                     <input type="radio" value="RX 2" name="RX Main">RX 2
-                </li>
-                <Li> Bagian Peralatan yang error 
-                    <input type="text"
-                    placeholder="Tulis Bagian yang Error..."
-                </Li>
-            </ol>
-        <Li> Nama Teknisi Pelaksana
-            <input type="text"
-            placeholder="Tulis Nama Teknisi..."
-        </Li>
-        <Li> NIK
-            <input type="text"
-            placeholder="NIK"
-        </Li>
-        <Li> Keterangan Tambahan 
+                </td>
+            </tr>
             <br/>
-            <textarea name="keterangan" rows="5" cols="30" 
-            placeholder="Tulis Keterangan Tambahan..."></textarea>
-        <br/><input type="submit" value="Submit"></Li>    
-    </ul>
- 
+            <li>Apakah Ada Bagian Peralatan yang Error?</li>
+                <textarea name="keterangan" rows="5" cols="30" 
+                placeholder="Tulis Keterangan Tambahan..."></textarea>
+        </ul>
+        <br/>    
+<table>
+    <tr>
+        <td>Nama Teknisi Pelaksana</td>
+        <td> : </td>
+        <td><input type="text"
+            placeholder="Nama Teknisi"
+            </td>   
+    </tr>
+    
+    <tr>
+        <td>NIK</td>
+        <td> : </td>
+        <td><input type="text"
+            placeholder="NIK"
+            </td>         
+    </tr>
+    <br/>
+    <tr>
+        <td><input type="submit" value="Submit"></td>
+    </tr>
+    </table>
+    <br/>
+            <img src="Logo_revou.png"
+            width="120px" alt="Logo RevoU" 
+            style="margin-bottom: 30px;margin-left: 80px;"
+    >        
+            <img src="Logo AIRNAV.png"
+            width="250px" alt="Logo AirNav"
+            style="margin-left: 50px;"
+    >
+    
+    <br/>
+    <hr/>
+    <center><h4>Copyright @ 2025 | Created by Thali'ah Rana S.</h4></center>
 
     
 
