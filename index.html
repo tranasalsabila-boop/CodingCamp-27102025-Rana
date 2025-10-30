@@ -3,9 +3,75 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Mini Project RevoU</title>
 </head>
 <body>
     
+    <center><h1><p style="background-color: rgb(187, 143, 182);"</h1>LOGBOOK HARIAN PERALATAN CNSD</h1>
+    <hr/></center>
+    
+    <center><h3>Logbook ini diperuntukkan sebagai pengisian pemeliharaan peralatan CNSD harian di AirNav Cabang Pontianak</h3></center>
+       
+    <p>Silahkan isi list berikut :</p>
+    <ul>
+        <Li> Nama Peralatan : <input type="text"
+            placeholder="Tulis Nama Peralatan..."
+        </Li>
+        <Li> Tanggal Pemeliharaan : <input type="date"></Li>
+        <Li> Jam Pemeliharaan : <input type="time"</Li>
+        <Li> Hasil Pengecekan: </Li>
+            <ol>
+                <li>Kebersihan Ruangan  
+                    <select>
+                        <option value="Baik">Baik</option>
+                        <option value="Tidak Baik">Tidak Baik</option>
+                    </select>
+                    <br/>
+                </li>
+                <li>Suhu Ruangan 
+                    <select>
+                        <option value="Baik">Baik</option>
+                        <option value="Tidak Baik">Tidak Baik</option>
+                    </select>
+                    <br/>
+                </li>
+                <li>Kondisi Peralatan
+                    <select>
+                        <option value="Normal">Normal</option>
+                        <option value="Tidak Normal">Tidak Normal</option>
+                    </select>
+                    <br/>
+                </li>
+                <li>TX Main 
+                    <input type="radio" value="TX 1" name="TX Main">TX 1
+                    <input type="radio" value="TX 2" name="TX Main">TX 2
+                </li>
+                <li>RX Main
+                    <input type="radio" value="RX 1" name="RX Main">RX 1
+                    <input type="radio" value="RX 2" name="RX Main">RX 2
+                </li>
+                <Li> Bagian Peralatan yang error 
+                    <input type="text"
+                    placeholder="Tulis Bagian yang Error..."
+                </Li>
+            </ol>
+        <Li> Nama Teknisi Pelaksana
+            <input type="text"
+            placeholder="Tulis Nama Teknisi..."
+        </Li>
+        <Li> NIK
+            <input type="text"
+            placeholder="NIK"
+        </Li>
+        <Li> Keterangan Tambahan 
+            <br/>
+            <textarea name="keterangan" rows="5" cols="30" 
+            placeholder="Tulis Keterangan Tambahan..."></textarea>
+        <br/><input type="submit" value="Submit"></Li>    
+    </ul>
+ 
+
+    
+
 </body>
 </html>
